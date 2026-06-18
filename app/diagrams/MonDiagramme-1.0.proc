@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:decision="http://www.bonitasoft.org/ns/bpm/process/decision" xmlns:expression="http://www.bonitasoft.org/ns/bpm/expression" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:process="http://www.bonitasoft.org/ns/bpm/process">
+  <process:MainProcess xmi:id="_ypT3sGpZEfGlc6z5NaLpdA" name="MonDiagramme" bonitaModelVersion="9">
+    <elements xmi:type="process:Pool" xmi:id="_ypVF0GpZEfGlc6z5NaLpdA" name="University">
+      <elements xmi:type="process:Lane" xmi:id="_ypWT8GpZEfGlc6z5NaLpdA" name="Student" actor="_Os9n4GrXEfGM_sxBYeT7Bg">
+        <elements xmi:type="process:StartEvent" xmi:id="_ypWT8WpZEfGlc6z5NaLpdA" name="Démarrer1" outgoing="_ypWUBmpZEfGlc6z5NaLpdA">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_ypWT8mpZEfGlc6z5NaLpdA" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_ypWT82pZEfGlc6z5NaLpdA" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_ypWT9GpZEfGlc6z5NaLpdA" name="" content="" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:Task" xmi:id="_ypWT9WpZEfGlc6z5NaLpdA" name="Submit plan" outgoing="_m196IGrVEfGM_sxBYeT7Bg" incoming="_ypWUBmpZEfGlc6z5NaLpdA _sfDpkGrVEfGM_sxBYeT7Bg" overrideActorsOfTheLane="false">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_ypWT9mpZEfGlc6z5NaLpdA" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_ypWT92pZEfGlc6z5NaLpdA" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_ypWT-GpZEfGlc6z5NaLpdA" name="" content="" returnTypeFixed="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_srGIMGraEfGM_sxBYeT7Bg">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_srGIMWraEfGM_sxBYeT7Bg" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_srGIMmraEfGM_sxBYeT7Bg" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_srGIM2raEfGM_sxBYeT7Bg" name="thesisInstanceInput.title_" content="thesisInstanceInput?.title_" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_srGINGraEfGM_sxBYeT7Bg" name="thesisInstanceInput" type="COMPLEX" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_srGINWraEfGM_sxBYeT7Bg" type="JAVA_METHOD" expression="setTitle_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_srGvQGraEfGM_sxBYeT7Bg">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_srGvQWraEfGM_sxBYeT7Bg" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_srGvQmraEfGM_sxBYeT7Bg" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_srGvQ2raEfGM_sxBYeT7Bg" name="thesisInstanceInput.plan_" content="thesisInstanceInput?.plan_" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_srGvRGraEfGM_sxBYeT7Bg" name="thesisInstanceInput" type="COMPLEX" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_srGvRWraEfGM_sxBYeT7Bg" type="JAVA_METHOD" expression="setPlan_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_lQpTYGrbEfGM_sxBYeT7Bg">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_lQpTYWrbEfGM_sxBYeT7Bg" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_n7BO8GrbEfGM_sxBYeT7Bg" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_lQpTYmrbEfGM_sxBYeT7Bg" name="SUBMITED" content="SUBMITED"/>
+            <operator xmi:type="expression:Operator" xmi:id="_lQpTY2rbEfGM_sxBYeT7Bg" type="JAVA_METHOD" expression="setPlanStatus_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_ypWT-WpZEfGlc6z5NaLpdA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_ypWT-mpZEfGlc6z5NaLpdA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_ypWT-2pZEfGlc6z5NaLpdA" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_ypWT_GpZEfGlc6z5NaLpdA" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_ypWT_WpZEfGlc6z5NaLpdA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <formMapping xmi:type="process:FormMapping" xmi:id="_ypWT_mpZEfGlc6z5NaLpdA">
+            <targetForm xmi:type="expression:Expression" xmi:id="_wWKrwGraEfGM_sxBYeT7Bg" name="submitPlanForm" content="0804dfb1-eb18-44f0-adfb-f1003dd5abd8" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+          </formMapping>
+          <contract xmi:type="process:Contract" xmi:id="_ypWUAGpZEfGlc6z5NaLpdA">
+            <inputs xmi:type="process:ContractInput" xmi:id="_srABkGraEfGM_sxBYeT7Bg" name="thesisInstanceInput" type="COMPLEX" dataReference="thesisInstance" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_srB2wGraEfGM_sxBYeT7Bg" name="title_" createMode="false"/>
+              <inputs xmi:type="process:ContractInput" xmi:id="_srB2wWraEfGM_sxBYeT7Bg" name="plan_" createMode="false"/>
+            </inputs>
+          </contract>
+          <expectedDuration xmi:type="expression:Expression" xmi:id="_ypWUAWpZEfGlc6z5NaLpdA" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:Task" xmi:id="_oqOGAGrVEfGM_sxBYeT7Bg" name="Review Plan" outgoing="_pHAvsGrVEfGM_sxBYeT7Bg" incoming="_m196IGrVEfGM_sxBYeT7Bg" overrideActorsOfTheLane="false">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_m1vQoGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_m1upkGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_m1vQoWrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_HvTf8GrcEfGM_sxBYeT7Bg">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_HvUHAGrcEfGM_sxBYeT7Bg" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_HvUHAWrcEfGM_sxBYeT7Bg" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_HvUHAmrcEfGM_sxBYeT7Bg" name="thesisInstanceInput.planStatus_" content="aproved ? &quot;APPROVED&quot; : &quot;REJECTED&quot;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_RuwZYGrhEfGFjIjndTp6zA" name="aproved" type="BOOLEAN">
+                <mapping xmi:type="process:ContractInputMapping" xmi:id="_RuxAcGrhEfGFjIjndTp6zA"/>
+              </referencedElements>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_HvUuEGrcEfGM_sxBYeT7Bg" type="JAVA_METHOD" expression="setPlanStatus_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_HvUuEWrcEfGM_sxBYeT7Bg">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_HvUuEmrcEfGM_sxBYeT7Bg" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_HvUuE2rcEfGM_sxBYeT7Bg" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_HvUuFGrcEfGM_sxBYeT7Bg" name="thesisInstanceInput.planComments_" content="thesisInstanceInput?.planComments_" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_9YP6oGrdEfGM_sxBYeT7Bg" name="thesisInstanceInput" type="COMPLEX" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_HvUuFmrcEfGM_sxBYeT7Bg" type="JAVA_METHOD" expression="setPlanComments_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_m1vQomrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_m1vQo2rVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_m1v3sGrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_m1v3smrVEfGM_sxBYeT7Bg" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_m1v3sWrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <formMapping xmi:type="process:FormMapping" xmi:id="_oqTll2rVEfGM_sxBYeT7Bg">
+            <targetForm xmi:type="expression:Expression" xmi:id="_hRruAGrcEfGM_sxBYeT7Bg" name="reviewPlanForm" content="ae63e177-dc6a-472e-892a-73f361387a0d" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+          </formMapping>
+          <contract xmi:type="process:Contract" xmi:id="_oqTllmrVEfGM_sxBYeT7Bg">
+            <inputs xmi:type="process:ContractInput" xmi:id="_HvBzIGrcEfGM_sxBYeT7Bg" name="thesisInstanceInput" type="COMPLEX" dataReference="thesisInstance" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_HvDoUGrcEfGM_sxBYeT7Bg" name="planComments_" createMode="false"/>
+            </inputs>
+            <inputs xmi:type="process:ContractInput" xmi:id="_ZzAV8GrcEfGM_sxBYeT7Bg" name="aproved" type="BOOLEAN">
+              <mapping xmi:type="process:ContractInputMapping" xmi:id="_ZzA9AGrcEfGM_sxBYeT7Bg"/>
+            </inputs>
+          </contract>
+          <expectedDuration xmi:type="expression:Expression" xmi:id="_oqUzsGrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:Task" xmi:id="_ylli8GrVEfGM_sxBYeT7Bg" name="Submit Thesis" outgoing="_1xQNsGrVEfGM_sxBYeT7Bg" incoming="_xOkFoGrVEfGM_sxBYeT7Bg _JVtr0GrWEfGM_sxBYeT7Bg" overrideActorsOfTheLane="false">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_xOS_4GrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_xORKsGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_xOS_4WrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_s6MFYGrgEfGFjIjndTp6zA">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_s6OhoGrgEfGFjIjndTp6zA" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_s6PIsGrgEfGFjIjndTp6zA" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_s6PIsWrgEfGFjIjndTp6zA" name="thesisInstanceInput.content_" content="thesisInstanceInput?.content_" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_s6PIsmrgEfGFjIjndTp6zA" name="thesisInstanceInput" type="COMPLEX" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_s6PIs2rgEfGFjIjndTp6zA" type="JAVA_METHOD" expression="setContent_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_0Buv0GrgEfGFjIjndTp6zA">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_0Bv98GrgEfGFjIjndTp6zA" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_0eTXEGrgEfGFjIjndTp6zA" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_0Bv98WrgEfGFjIjndTp6zA" name="SUBMITED" content="SUBMITED"/>
+            <operator xmi:type="expression:Operator" xmi:id="_0Bv98mrgEfGFjIjndTp6zA" type="JAVA_METHOD" expression="setReportStatus_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_xOTm8GrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_xOTm8WrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_xOTm8mrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_xOTm9GrVEfGM_sxBYeT7Bg" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_xOTm82rVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <formMapping xmi:type="process:FormMapping" xmi:id="_ylnYJ2rVEfGM_sxBYeT7Bg">
+            <targetForm xmi:type="expression:Expression" xmi:id="_ubYLUGrgEfGFjIjndTp6zA" name="submitThesisForm" content="3556896f-a678-4930-8bab-3e2adf1b1969" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+          </formMapping>
+          <contract xmi:type="process:Contract" xmi:id="_ylnYJmrVEfGM_sxBYeT7Bg">
+            <inputs xmi:type="process:ContractInput" xmi:id="_s5_REGrgEfGFjIjndTp6zA" name="thesisInstanceInput" type="COMPLEX" dataReference="thesisInstance" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_s6BGQGrgEfGFjIjndTp6zA" name="content_" createMode="false"/>
+            </inputs>
+          </contract>
+          <expectedDuration xmi:type="expression:Expression" xmi:id="_yln_MGrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:Task" xmi:id="_3n3xEGrVEfGM_sxBYeT7Bg" name="Review Thesis" outgoing="_8bHdoGrVEfGM_sxBYeT7Bg" incoming="_1xQNsGrVEfGM_sxBYeT7Bg" overrideActorsOfTheLane="false">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_1xLVMWrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_1xLVMGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_1xLVMmrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <operations xmi:type="expression:Operation" xmi:id="_9aa9gGrgEfGFjIjndTp6zA">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_9acysGrgEfGFjIjndTp6zA" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_9aeA0GrgEfGFjIjndTp6zA" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_9aeA0WrgEfGFjIjndTp6zA" name="thesisInstanceInput.reportComments_" content="thesisInstanceInput?.reportComments_" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_9aeA0mrgEfGFjIjndTp6zA" name="thesisInstanceInput" type="COMPLEX" createMode="false"/>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_9aeA02rgEfGFjIjndTp6zA" type="JAVA_METHOD" expression="setReportComments_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <operations xmi:type="expression:Operation" xmi:id="_SVS08GrhEfGFjIjndTp6zA">
+            <leftOperand xmi:type="expression:Expression" xmi:id="_SVS08WrhEfGFjIjndTp6zA" name="thesisInstance" content="thesisInstance" type="TYPE_VARIABLE" returnType="com.company.model.Thesis">
+              <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_S2SCIGrhEfGFjIjndTp6zA" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+            </leftOperand>
+            <rightOperand xmi:type="expression:Expression" xmi:id="_SVS08mrhEfGFjIjndTp6zA" name="newScript()" content="aproved ? &quot;APPROVED&quot; : &quot;REJECTED&quot;" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT">
+              <referencedElements xmi:type="process:ContractInput" xmi:id="_WEjU8GrhEfGFjIjndTp6zA" name="aproved" type="BOOLEAN">
+                <mapping xmi:type="process:ContractInputMapping" xmi:id="_WEjU8WrhEfGFjIjndTp6zA"/>
+              </referencedElements>
+            </rightOperand>
+            <operator xmi:type="expression:Operator" xmi:id="_SVS082rhEfGFjIjndTp6zA" type="JAVA_METHOD" expression="setReportStatus_">
+              <inputTypes>java.lang.String</inputTypes>
+            </operator>
+          </operations>
+          <loopCondition xmi:type="expression:Expression" xmi:id="_1xLVM2rVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <loopMaximum xmi:type="expression:Expression" xmi:id="_1xL8QGrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <cardinalityExpression xmi:type="expression:Expression" xmi:id="_1xL8QWrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Integer" returnTypeFixed="true"/>
+          <iteratorExpression xmi:type="expression:Expression" xmi:id="_1xL8Q2rVEfGM_sxBYeT7Bg" name="multiInstanceIterator" content="multiInstanceIterator" type="MULTIINSTANCE_ITERATOR_TYPE" returnType="java.lang.Object" returnTypeFixed="true"/>
+          <completionCondition xmi:type="expression:Expression" xmi:id="_1xL8QmrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+          <formMapping xmi:type="process:FormMapping" xmi:id="_3n4_OGrVEfGM_sxBYeT7Bg">
+            <targetForm xmi:type="expression:Expression" xmi:id="_ArMKsGrhEfGFjIjndTp6zA" name="reviewThesisForm" content="88315a8d-e17c-4bb8-be0a-10cc93824bfc" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+          </formMapping>
+          <contract xmi:type="process:Contract" xmi:id="_3n4_N2rVEfGM_sxBYeT7Bg">
+            <inputs xmi:type="process:ContractInput" xmi:id="_9aTowGrgEfGFjIjndTp6zA" name="thesisInstanceInput" type="COMPLEX" dataReference="thesisInstance" createMode="false">
+              <inputs xmi:type="process:ContractInput" xmi:id="_9aVd8GrgEfGFjIjndTp6zA" name="reportComments_" createMode="false"/>
+            </inputs>
+            <inputs xmi:type="process:ContractInput" xmi:id="_92zXgGrgEfGFjIjndTp6zA" name="aproved" type="BOOLEAN">
+              <mapping xmi:type="process:ContractInputMapping" xmi:id="_92zXgWrgEfGFjIjndTp6zA"/>
+            </inputs>
+          </contract>
+          <expectedDuration xmi:type="expression:Expression" xmi:id="_3n5mQGrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Long" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:EndEvent" xmi:id="_D4cK0GrWEfGM_sxBYeT7Bg" name="Fin1" incoming="_D4w68GrWEfGM_sxBYeT7Bg">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_D4gcQGrWEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_D4fOIGrWEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_D4hqYGrWEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:XORGateway" xmi:id="_XrmvIGrdEfGM_sxBYeT7Bg" name="aprove plan" outgoing="_sfDpkGrVEfGM_sxBYeT7Bg _xOkFoGrVEfGM_sxBYeT7Bg" incoming="_pHAvsGrVEfGM_sxBYeT7Bg">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_pG6pEWrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_pG6pEGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_pG6pEmrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+        </elements>
+        <elements xmi:type="process:XORGateway" xmi:id="_YXKNkGrdEfGM_sxBYeT7Bg" name="Aprove Thesis" outgoing="_D4w68GrWEfGM_sxBYeT7Bg _JVtr0GrWEfGM_sxBYeT7Bg" incoming="_8bHdoGrVEfGM_sxBYeT7Bg">
+          <dynamicLabel xmi:type="expression:Expression" xmi:id="_8a4NEGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <dynamicDescription xmi:type="expression:Expression" xmi:id="_8a3mAGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+          <stepSummary xmi:type="expression:Expression" xmi:id="_8a40IGrVEfGM_sxBYeT7Bg" name="" content="" returnTypeFixed="true"/>
+        </elements>
+      </elements>
+      <elements xmi:type="process:Lane" xmi:id="_IsyOIGrXEfGM_sxBYeT7Bg" name="Supervisor" actor="_C-EX0GrXEfGM_sxBYeT7Bg"/>
+      <data xmi:type="process:BusinessObjectData" xmi:id="_5shMkGrZEfGM_sxBYeT7Bg" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis">
+        <defaultValue xmi:type="expression:Expression" xmi:id="_5shzoGrZEfGM_sxBYeT7Bg" name="" content="" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Object"/>
+      </data>
+      <formMapping xmi:type="process:FormMapping" xmi:id="_ypWUAmpZEfGlc6z5NaLpdA">
+        <targetForm xmi:type="expression:Expression" xmi:id="_YLoysGrgEfGFjIjndTp6zA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      </formMapping>
+      <overviewFormMapping xmi:type="process:FormMapping" xmi:id="_ypWUBGpZEfGlc6z5NaLpdA">
+        <targetForm xmi:type="expression:Expression" xmi:id="_ypWUBWpZEfGlc6z5NaLpdA" name="" content="" type="FORM_REFERENCE_TYPE" returnTypeFixed="true"/>
+      </overviewFormMapping>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_ypWUBmpZEfGlc6z5NaLpdA" target="_ypWT9WpZEfGlc6z5NaLpdA" source="_ypWT8WpZEfGlc6z5NaLpdA">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_ypWUB2pZEfGlc6z5NaLpdA"/>
+        <condition xmi:type="expression:Expression" xmi:id="_ypWUCGpZEfGlc6z5NaLpdA" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_m196IGrVEfGM_sxBYeT7Bg" target="_oqOGAGrVEfGM_sxBYeT7Bg" source="_ypWT9WpZEfGlc6z5NaLpdA">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_m1-hMGrVEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_m1-hMWrVEfGM_sxBYeT7Bg" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_pHAvsGrVEfGM_sxBYeT7Bg" target="_XrmvIGrdEfGM_sxBYeT7Bg" source="_oqOGAGrVEfGM_sxBYeT7Bg">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_pHBWwGrVEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_pHBWwWrVEfGM_sxBYeT7Bg" name="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_sfDpkGrVEfGM_sxBYeT7Bg" target="_ypWT9WpZEfGlc6z5NaLpdA" source="_XrmvIGrdEfGM_sxBYeT7Bg" isDefault="true">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_sfH7AGrVEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_sfH7AWrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_xOkFoGrVEfGM_sxBYeT7Bg" target="_ylli8GrVEfGM_sxBYeT7Bg" source="_XrmvIGrdEfGM_sxBYeT7Bg">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_xOlTwGrVEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_xOl60GrVEfGM_sxBYeT7Bg" name="newScript()" content="thesisInstance.planStatus_.equals(&quot;APPROVED&quot;);" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean" returnTypeFixed="true">
+          <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_O6qhIGrhEfGFjIjndTp6zA" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+        </condition>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_1xQNsGrVEfGM_sxBYeT7Bg" target="_3n3xEGrVEfGM_sxBYeT7Bg" source="_ylli8GrVEfGM_sxBYeT7Bg">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_1xRb0GrVEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_1xRb0WrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_8bHdoGrVEfGM_sxBYeT7Bg" target="_YXKNkGrdEfGM_sxBYeT7Bg" source="_3n3xEGrVEfGM_sxBYeT7Bg">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_8bIrwGrVEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_8bIrwWrVEfGM_sxBYeT7Bg" name="" content="" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_D4w68GrWEfGM_sxBYeT7Bg" target="_D4cK0GrWEfGM_sxBYeT7Bg" source="_YXKNkGrdEfGM_sxBYeT7Bg">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_D4xiAGrWEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_D4yJEGrWEfGM_sxBYeT7Bg" name="newScript()" content="thesisInstance.getReportStatus_().equals(&quot;APPROVED&quot;);" interpreter="GROOVY" type="TYPE_READ_ONLY_SCRIPT" returnType="java.lang.Boolean" returnTypeFixed="true">
+          <referencedElements xmi:type="process:BusinessObjectData" xmi:id="_Zsx_4GrhEfGFjIjndTp6zA" name="thesisInstance" dataType="_ypWUImpZEfGlc6z5NaLpdA" className="com.company.model.Thesis"/>
+        </condition>
+      </connections>
+      <connections xmi:type="process:SequenceFlow" xmi:id="_JVtr0GrWEfGM_sxBYeT7Bg" target="_ylli8GrVEfGM_sxBYeT7Bg" source="_YXKNkGrdEfGM_sxBYeT7Bg" isDefault="true">
+        <decisionTable xmi:type="decision:DecisionTable" xmi:id="_JVwvIGrWEfGM_sxBYeT7Bg"/>
+        <condition xmi:type="expression:Expression" xmi:id="_JVx9QGrWEfGM_sxBYeT7Bg" name="false" content="false" returnType="java.lang.Boolean" returnTypeFixed="true"/>
+      </connections>
+      <actors xmi:type="process:Actor" xmi:id="_ypWUCWpZEfGlc6z5NaLpdA" documentation="Ceci est un exemple d'acteur associé à tous les utilisateurs d'ACME" name="Employee actor"/>
+      <actors xmi:type="process:Actor" xmi:id="_C-EX0GrXEfGM_sxBYeT7Bg" name="Supervisor"/>
+      <actors xmi:type="process:Actor" xmi:id="_Os9n4GrXEfGM_sxBYeT7Bg" name="Student" initiator="true"/>
+      <contract xmi:type="process:Contract" xmi:id="_ypWUCmpZEfGlc6z5NaLpdA"/>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_ypWUC2pZEfGlc6z5NaLpdA">
+        <name xmi:type="expression:Expression" xmi:id="_ypWUDGpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_ypWUDWpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_ypWUDmpZEfGlc6z5NaLpdA">
+        <name xmi:type="expression:Expression" xmi:id="_ypWUD2pZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_ypWUEGpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_ypWUEWpZEfGlc6z5NaLpdA">
+        <name xmi:type="expression:Expression" xmi:id="_ypWUEmpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_ypWUE2pZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_ypWUFGpZEfGlc6z5NaLpdA">
+        <name xmi:type="expression:Expression" xmi:id="_ypWUFWpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_ypWUFmpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+      <searchIndexes xmi:type="process:SearchIndex" xmi:id="_ypWUF2pZEfGlc6z5NaLpdA">
+        <name xmi:type="expression:Expression" xmi:id="_ypWUGGpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+        <value xmi:type="expression:Expression" xmi:id="_ypWUGWpZEfGlc6z5NaLpdA" content="" returnTypeFixed="true"/>
+      </searchIndexes>
+    </elements>
+    <datatypes xmi:type="process:BooleanType" xmi:id="_ypWUGmpZEfGlc6z5NaLpdA" name="Boolean"/>
+    <datatypes xmi:type="process:DateType" xmi:id="_ypWUG2pZEfGlc6z5NaLpdA" name="Date"/>
+    <datatypes xmi:type="process:IntegerType" xmi:id="_ypWUHGpZEfGlc6z5NaLpdA" name="Integer"/>
+    <datatypes xmi:type="process:LongType" xmi:id="_ypWUHWpZEfGlc6z5NaLpdA" name="Long"/>
+    <datatypes xmi:type="process:DoubleType" xmi:id="_ypWUHmpZEfGlc6z5NaLpdA" name="Double"/>
+    <datatypes xmi:type="process:StringType" xmi:id="_ypWUH2pZEfGlc6z5NaLpdA" name="Text"/>
+    <datatypes xmi:type="process:JavaType" xmi:id="_ypWUIGpZEfGlc6z5NaLpdA" name="Java_object"/>
+    <datatypes xmi:type="process:XMLType" xmi:id="_ypWUIWpZEfGlc6z5NaLpdA" name="XML"/>
+    <datatypes xmi:type="process:BusinessObjectType" xmi:id="_ypWUImpZEfGlc6z5NaLpdA" name="Business_Object"/>
+  </process:MainProcess>
+  <notation:Diagram xmi:id="_ypW7AGpZEfGlc6z5NaLpdA" type="Process" element="_ypT3sGpZEfGlc6z5NaLpdA" name="MonDiagramme" measurementUnit="Pixel">
+    <children xmi:type="notation:Node" xmi:id="_ypW7AWpZEfGlc6z5NaLpdA" type="2007" element="_ypVF0GpZEfGlc6z5NaLpdA">
+      <children xmi:type="notation:DecorationNode" xmi:id="_ypW7AmpZEfGlc6z5NaLpdA" type="5008"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_ypW7A2pZEfGlc6z5NaLpdA" type="7001">
+        <children xmi:type="notation:Node" xmi:id="_ypW7BGpZEfGlc6z5NaLpdA" type="3007" element="_ypWT8GpZEfGlc6z5NaLpdA">
+          <children xmi:type="notation:DecorationNode" xmi:id="_ypW7BWpZEfGlc6z5NaLpdA" type="5007"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_ypW7BmpZEfGlc6z5NaLpdA" type="7002">
+            <children xmi:type="notation:Shape" xmi:id="_ypW7B2pZEfGlc6z5NaLpdA" type="3005" element="_ypWT9WpZEfGlc6z5NaLpdA" fontName=".AppleSystemUIFont" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_ypW7CGpZEfGlc6z5NaLpdA" type="5005"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ypW7CWpZEfGlc6z5NaLpdA" x="160" y="60"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_ypW7CmpZEfGlc6z5NaLpdA" type="3002" element="_ypWT8WpZEfGlc6z5NaLpdA" fontName=".AppleSystemUIFont">
+              <children xmi:type="notation:DecorationNode" xmi:id="_ypW7C2pZEfGlc6z5NaLpdA" type="5024">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_ypW7DGpZEfGlc6z5NaLpdA" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ypW7DWpZEfGlc6z5NaLpdA" x="60" y="68"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_oqXP8GrVEfGM_sxBYeT7Bg" type="3005" element="_oqOGAGrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_oqaTQGrVEfGM_sxBYeT7Bg" type="5005"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oqYeEGrVEfGM_sxBYeT7Bg" x="301" y="60" width="100" height="50"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_ylp0YGrVEfGM_sxBYeT7Bg" type="3005" element="_ylli8GrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_ylus4GrVEfGM_sxBYeT7Bg" type="5005"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ylp0YWrVEfGM_sxBYeT7Bg" x="539" y="100" width="100" height="50"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_3n60YGrVEfGM_sxBYeT7Bg" type="3005" element="_3n3xEGrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont" fillColor="14334392" lineColor="10710316">
+              <children xmi:type="notation:DecorationNode" xmi:id="_3n8pkGrVEfGM_sxBYeT7Bg" type="5005"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_3n60YWrVEfGM_sxBYeT7Bg" x="694" y="48" width="100" height="50"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_D4qNQGrWEfGM_sxBYeT7Bg" type="3003" element="_D4cK0GrWEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont">
+              <children xmi:type="notation:DecorationNode" xmi:id="_D4tQkGrWEfGM_sxBYeT7Bg" type="5025">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_D4t3oGrWEfGM_sxBYeT7Bg" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_D4qNQWrWEfGM_sxBYeT7Bg" x="959" y="109"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_Xr97gGrdEfGM_sxBYeT7Bg" type="3008" element="_XrmvIGrdEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont">
+              <children xmi:type="notation:DecorationNode" xmi:id="_XsC0AGrdEfGM_sxBYeT7Bg" type="5026">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_XsDbEGrdEfGM_sxBYeT7Bg" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xr-ikGrdEfGM_sxBYeT7Bg" x="441" y="103" width="43" height="43"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_YXUloGrdEfGM_sxBYeT7Bg" type="3008" element="_YXKNkGrdEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont">
+              <children xmi:type="notation:DecorationNode" xmi:id="_YXXo8GrdEfGM_sxBYeT7Bg" type="5026">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_YXYQAGrdEfGM_sxBYeT7Bg" y="5"/>
+              </children>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YXUloWrdEfGM_sxBYeT7Bg" x="847" y="100" width="43" height="43"/>
+            </children>
+          </children>
+          <styles xmi:type="notation:DescriptionStyle" xmi:id="_ypW7DmpZEfGlc6z5NaLpdA"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_ypW7D2pZEfGlc6z5NaLpdA" fontName=".AppleSystemUIFont"/>
+          <styles xmi:type="notation:LineStyle" xmi:id="_ypW7EGpZEfGlc6z5NaLpdA"/>
+          <styles xmi:type="notation:FillStyle" xmi:id="_ypW7EWpZEfGlc6z5NaLpdA"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ypW7EmpZEfGlc6z5NaLpdA"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Is9NQGrXEfGM_sxBYeT7Bg" type="3007" element="_IsyOIGrXEfGM_sxBYeT7Bg">
+          <children xmi:type="notation:DecorationNode" xmi:id="_ItAQkGrXEfGM_sxBYeT7Bg" type="5007"/>
+          <children xmi:type="notation:DecorationNode" xmi:id="_ItAQkWrXEfGM_sxBYeT7Bg" type="7002"/>
+          <styles xmi:type="notation:DescriptionStyle" xmi:id="_Is90UGrXEfGM_sxBYeT7Bg"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_Is90UWrXEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+          <styles xmi:type="notation:LineStyle" xmi:id="_Is90UmrXEfGM_sxBYeT7Bg"/>
+          <styles xmi:type="notation:FillStyle" xmi:id="_ItA3oGrXEfGM_sxBYeT7Bg"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Is90U2rXEfGM_sxBYeT7Bg" x="124" y="184"/>
+        </children>
+      </children>
+      <styles xmi:type="notation:DescriptionStyle" xmi:id="_ypW7E2pZEfGlc6z5NaLpdA"/>
+      <styles xmi:type="notation:FontStyle" xmi:id="_ypW7FGpZEfGlc6z5NaLpdA" fontName=".AppleSystemUIFont"/>
+      <styles xmi:type="notation:LineStyle" xmi:id="_ypW7FWpZEfGlc6z5NaLpdA"/>
+      <styles xmi:type="notation:FillStyle" xmi:id="_ypW7FmpZEfGlc6z5NaLpdA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ypW7F2pZEfGlc6z5NaLpdA" width="1190" height="250"/>
+    </children>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_ypW7GGpZEfGlc6z5NaLpdA"/>
+    <edges xmi:type="notation:Connector" xmi:id="_ypW7GWpZEfGlc6z5NaLpdA" type="4001" element="_ypWUBmpZEfGlc6z5NaLpdA" source="_ypW7CmpZEfGlc6z5NaLpdA" target="_ypW7B2pZEfGlc6z5NaLpdA" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_ypW7GmpZEfGlc6z5NaLpdA" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ypW7G2pZEfGlc6z5NaLpdA" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_ypW7HGpZEfGlc6z5NaLpdA" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ypW7HWpZEfGlc6z5NaLpdA" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_m2CLkGrVEfGM_sxBYeT7Bg" type="4001" element="_m196IGrVEfGM_sxBYeT7Bg" source="_ypW7B2pZEfGlc6z5NaLpdA" target="_oqXP8GrVEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_m2CyoGrVEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_m2CyoWrVEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_m2CLkWrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_m2CLkmrVEfGM_sxBYeT7Bg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_pHCk4GrVEfGM_sxBYeT7Bg" type="4001" element="_pHAvsGrVEfGM_sxBYeT7Bg" source="_oqXP8GrVEfGM_sxBYeT7Bg" target="_Xr97gGrdEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_pHLHwGrVEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_pHLHwWrVEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_pHDL8GrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_pHDL8WrVEfGM_sxBYeT7Bg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_sfRE8GrVEfGM_sxBYeT7Bg" type="4001" element="_sfDpkGrVEfGM_sxBYeT7Bg" source="_Xr97gGrdEfGM_sxBYeT7Bg" target="_ypW7B2pZEfGlc6z5NaLpdA" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_sfThMGrVEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_sfUIQGrVEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_sfRsAGrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_sfRsAWrVEfGM_sxBYeT7Bg" points="[-22, 12, 308, 96]$[-22, 25, 308, 109]$[-330, 25, 0, 109]$[-330, -59, 0, 25]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_sfjY0GrVEfGM_sxBYeT7Bg" id="(1.0,0.7209302325581395)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_xOmh4GrVEfGM_sxBYeT7Bg" type="4001" element="_xOkFoGrVEfGM_sxBYeT7Bg" source="_Xr97gGrdEfGM_sxBYeT7Bg" target="_ylp0YGrVEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_xOoXEGrVEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_xOoXEWrVEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_xOnI8GrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_xOnwAGrVEfGM_sxBYeT7Bg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_1xSC4GrVEfGM_sxBYeT7Bg" type="4001" element="_1xQNsGrVEfGM_sxBYeT7Bg" source="_ylp0YGrVEfGM_sxBYeT7Bg" target="_3n60YGrVEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_1xTRAGrVEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_1xTRAWrVEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_1xSC4WrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1xSC4mrVEfGM_sxBYeT7Bg" points="[0, -25, -155, 27]$[0, -41, -155, 11]$[105, -41, -50, 11]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_8bJS0GrVEfGM_sxBYeT7Bg" type="4001" element="_8bHdoGrVEfGM_sxBYeT7Bg" source="_3n60YGrVEfGM_sxBYeT7Bg" target="_YXUloGrdEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_8bKg8GrVEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_8bKg8WrVEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_8bJ54GrVEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_8bJ54WrVEfGM_sxBYeT7Bg" points="[50, 11, -74, -37]$[124, 11, 0, -37]$[124, 27, 0, -21]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_D4ywIGrWEfGM_sxBYeT7Bg" type="4001" element="_D4w68GrWEfGM_sxBYeT7Bg" source="_YXUloGrdEfGM_sxBYeT7Bg" target="_D4qNQGrWEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_D4zXMGrWEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_D4zXMWrWEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_D4ywIWrWEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_D4ywImrWEfGM_sxBYeT7Bg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_JVzLYGrWEfGM_sxBYeT7Bg" type="4001" element="_JVtr0GrWEfGM_sxBYeT7Bg" source="_YXUloGrdEfGM_sxBYeT7Bg" target="_ylp0YGrVEfGM_sxBYeT7Bg" roundedBendpointsRadius="10" routing="Rectilinear">
+      <children xmi:type="notation:DecorationNode" xmi:id="_JV1AkGrWEfGM_sxBYeT7Bg" type="6001">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_JV1AkWrWEfGM_sxBYeT7Bg" y="-10"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_JVzLYWrWEfGM_sxBYeT7Bg" fontName=".AppleSystemUIFont"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_JVzLYmrWEfGM_sxBYeT7Bg" points="[-22, 23, 260, 3]$[-22, 74, 260, 54]$[-301, 74, -19, 54]$[-301, 30, -19, 10]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JV6gIGrWEfGM_sxBYeT7Bg" id="(1.0,0.46511627906976744)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_JV7HMGrWEfGM_sxBYeT7Bg" id="(0.69,0.8)"/>
+    </edges>
+  </notation:Diagram>
+</xmi:XMI>
